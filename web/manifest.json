@@ -1,11 +1,11 @@
 {
-    "name": "RIG-CAR Fleet Dashboard",
+    "name": "RIG-CAR",
     "short_name": "RIG-CAR",
     "start_url": ".",
     "display": "standalone",
-    "background_color": "#F5F7F8",
-    "theme_color": "#FF6B35",
-    "description": "Fleet management dashboard for RIG-CAR.",
+    "background_color": "#0a110e",
+    "theme_color": "#10B981",
+    "description": "Godot 4 vehicle auto-rigger and pre-rigged fleet library.",
     "orientation": "portrait-primary",
     "prefer_related_applications": false,
     "icons": [
